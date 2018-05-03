@@ -1,4 +1,4 @@
-# Requirements/notes:
+# Requirements/Notes:
 * Must use openMPI 1.X on the cluster
 * Cannot use InfiniBand-version of the compiled openMPI library
 * Ensure that both Rmpi and doMPI are installed and load properly
