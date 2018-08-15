@@ -1,1 +1,1 @@
-<h4 align = "right">parEBEN | Created by Colby T. Ford, Ph.D. - The University of North Carolina at Charlotte, Dept. of Bioinformatics and Genomics</div>
+<img align="middle" src="https://advancement.uncc.edu/sites/advancement.uncc.edu/files/media/crown.gif" alt="parEBEN icon" width="50"><h4 align = "right">parEBEN | Created by Colby T. Ford, Ph.D. - The University of North Carolina at Charlotte, Dept. of Bioinformatics and Genomics</div>
