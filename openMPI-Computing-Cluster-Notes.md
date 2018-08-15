@@ -12,7 +12,7 @@
 #PBS -l nodes=16:ppn=16
 #PBS -l walltime=24:00:00
 
-module load openmpi/1.10.0 R/3.5.0
+module load openmpi/1.10.0 R/3.4.3
 cd $PBS_O_WORKDIR
 
 nodecnt=`wc -l $PBS_NODEFILE | awk '{print $1}'`
